@@ -16,19 +16,19 @@ find ```"filesharingDirectories"``` and replace it ```"filesharingDirectories": 
 
 ## (1) How to install ab
 
-### For Mac
+- For Mac
 
 ```bash
 brew install httpd
 ```
 
-### For CentOS
+- For CentOS
 
 ```bash
 yum install -y httpd-tools
 ```
 
-### For Ubuntu/Debian
+- For Ubuntu/Debian
 
 ```bash
 sudo apt-get update
