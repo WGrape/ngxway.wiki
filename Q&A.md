@@ -26,6 +26,12 @@ Firstly, you should check the port with ```lsof -i:port``` command, if no servic
 
 ```docker: Error response from daemon: Ports are not available: exposing port TCP 0.0.0.0:8000 -> 0.0.0.0:0: listen tcp 0.0.0.0:8000: bind: address already in use.```
 
+## (4) how to enter docker
+
+```bash
+docker exec -it ngxwayContainer bsah
+```
+
 # 2. About ApacheBenchmark Tool
 
 What is [ab](https://httpd.apache.org/docs/2.4/programs/ab.html) ? It's be used for benchmarking server or something.
