@@ -1,6 +1,6 @@
-# About Docker Desktop for Mac
+# 1. About Docker Desktop for Mac
 
-## Exit code 152
+## (1) Exit code 152
 
 ```bash
 rm -rf ~/Library/Containers/com.docker.*
@@ -12,9 +12,9 @@ find ```"filesharingDirectories"``` and replace it ```"filesharingDirectories": 
 
 
 
-# About ApacheBenchmark Tool
+# 2. About ApacheBenchmark Tool
 
-## How to install ab
+## (1) How to install ab
 
 ### For Mac
 
@@ -28,7 +28,7 @@ brew install httpd
 yum install -y httpd-tools
 ```
 
-## For Ubuntu/Debian
+### For Ubuntu/Debian
 
 ```bash
 sudo apt-get update
