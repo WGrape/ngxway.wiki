@@ -51,3 +51,8 @@ sudo apt-get update
 sudo apt-get install apache2-utils
 ```
 
+# 3. About Start errors
+
+## (1) error: volume mount error
+
+If you encounter this error, it may be due to insufficient permissions, please have a try [docker: Error response from daemon: Mounts denied](), if it not work, and try changing to the correct permission group to ensure normal write permissions.
