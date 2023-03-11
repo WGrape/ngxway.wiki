@@ -16,7 +16,7 @@ you just find ```"filesharingDirectories"``` and replace it ```"filesharingDirec
 
 <img width="748" alt="image" src="https://user-images.githubusercontent.com/35942268/224471074-1ef11c14-1313-4501-987d-873260e673c8.png">
 
-You can configure shared paths from Docker -> Preferences... -> Resources -> File Sharing, as following.
+You can configure shared paths from Docker -> Preferences... -> Resources -> File Sharing, as follows.
 
 <img width="881" alt="image" src="https://user-images.githubusercontent.com/35942268/224471109-6e73462a-957e-4b9d-a934-76b6a3c5538d.png">
 
@@ -55,7 +55,7 @@ sudo apt-get install apache2-utils
 
 ## (1) error: volume mount error
 
-If you encounter this error, please have a try [docker: Error response from daemon: Mounts denied](https://github.com/WGrape/ngxway/wiki/Q&A#2-docker-error-response-from-daemon-mounts-denied), if it not work, you can change ```file sharing``` as following.
+If you encounter this error, please have a try [docker: Error response from daemon: Mounts denied](https://github.com/WGrape/ngxway/wiki/Q&A#2-docker-error-response-from-daemon-mounts-denied), if it not work, you can change ```file sharing``` as follows.
 
 <img width="1348" alt="image" src="https://user-images.githubusercontent.com/35942268/224477706-278faf9c-7e06-4c99-b623-506c698d5d46.png">
 
