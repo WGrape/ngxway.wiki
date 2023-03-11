@@ -10,9 +10,7 @@ rm -rf ~/Library/Containers/com.docker.*
 vi ~/Library/Group\ Containers/group.com.docker/settings.json
 ```
 
-find ```"filesharingDirectories"``` and replace it ```"filesharingDirectories": []```
-
-
+you just find ```"filesharingDirectories"``` and replace it ```"filesharingDirectories": []```.
 
 # 2. About ApacheBenchmark Tool
 
