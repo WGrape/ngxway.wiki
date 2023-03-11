@@ -20,6 +20,12 @@ You can configure shared paths from Docker -> Preferences... -> Resources -> Fil
 
 <img width="881" alt="image" src="https://user-images.githubusercontent.com/35942268/224471109-6e73462a-957e-4b9d-a934-76b6a3c5538d.png">
 
+## (3) docker: Error response from daemon: Ports are not available
+
+If no service using the target port on your machine, you can try to restart docker or your machine.
+
+```docker: Error response from daemon: Ports are not available: exposing port TCP 0.0.0.0:8000 -> 0.0.0.0:0: listen tcp 0.0.0.0:8000: bind: address already in use.```
+
 # 2. About ApacheBenchmark Tool
 
 What is [ab](https://httpd.apache.org/docs/2.4/programs/ab.html) ? It's be used for benchmarking server or something.
