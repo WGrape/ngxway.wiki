@@ -55,4 +55,4 @@ sudo apt-get install apache2-utils
 
 ## (1) error: volume mount error
 
-If you encounter this error, it may be due to insufficient permissions, please have a try [docker: Error response from daemon: Mounts denied](https://github.com/WGrape/ngxway/wiki/Q&A#2-docker-error-response-from-daemon-mounts-denied), if it not work, and try changing to the correct permission group to ensure normal write permissions.
+If you encounter this error, please have a try [docker: Error response from daemon: Mounts denied](https://github.com/WGrape/ngxway/wiki/Q&A#2-docker-error-response-from-daemon-mounts-denied), if it not work, it may be due to permission error, try changing to the correct permission group.
