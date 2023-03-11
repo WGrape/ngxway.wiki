@@ -55,7 +55,11 @@ sudo apt-get install apache2-utils
 
 ## (1) error: volume mount error
 
-If you encounter this error, please have a try [docker: Error response from daemon: Mounts denied](https://github.com/WGrape/ngxway/wiki/Q&A#2-docker-error-response-from-daemon-mounts-denied), if it not work, it may be due to permission error, try changing to the correct permission group.
+If you encounter this error, please have a try [docker: Error response from daemon: Mounts denied](https://github.com/WGrape/ngxway/wiki/Q&A#2-docker-error-response-from-daemon-mounts-denied), if it not work, you can change ```file sharing``` as following.
+
+<img width="1348" alt="image" src="https://user-images.githubusercontent.com/35942268/224477706-278faf9c-7e06-4c99-b623-506c698d5d46.png">
+
+If you still have problems, it may be due to permission error, try changing to the correct permission group or using another directory.
 
 ## (2) error: [internal] load metadata for docker.io/openresty/openresty:1.21.4.1-4-centos7
 
