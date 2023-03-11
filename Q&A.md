@@ -16,6 +16,8 @@ find ```"filesharingDirectories"``` and replace it ```"filesharingDirectories": 
 
 # 2. About ApacheBenchmark Tool
 
+What is [ab](https://httpd.apache.org/docs/2.4/programs/ab.html) ? 
+
 ## (1) How to install ab
 
 - For Mac
