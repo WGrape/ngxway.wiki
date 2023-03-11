@@ -67,3 +67,11 @@ If you still have problems, it may be due to permission error, try changing to t
 
 You just run ```rm  ~/.docker/config.json``` and try again.
 
+# 4、About Yum
+
+## (1) Errno 14: HTTP Error 400 - Bad Request
+
+If you encounter this error, you can try to disable the proxy you are using.
+
+<img width="1032" alt="image" src="https://user-images.githubusercontent.com/35942268/224481389-798045a7-58f6-4392-821a-1e44c4d81ae5.png">
+
