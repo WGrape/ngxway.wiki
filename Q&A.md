@@ -2,6 +2,8 @@
 
 ## (1) Exit code 152
 
+<img width="550" alt="image" src="https://user-images.githubusercontent.com/35942268/224470338-2270d682-d93d-4b43-9f04-17c5e4054b78.png">
+
 ```bash
 rm -rf ~/Library/Containers/com.docker.*
 
