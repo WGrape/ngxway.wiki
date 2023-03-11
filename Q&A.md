@@ -75,3 +75,4 @@ If you encounter this error, you can try to disable the proxy you are using.
 
 <img width="1032" alt="image" src="https://user-images.githubusercontent.com/35942268/224481389-798045a7-58f6-4392-821a-1e44c4d81ae5.png">
 
+If you still have problems, you can try it : https://access.redhat.com/solutions/200153
