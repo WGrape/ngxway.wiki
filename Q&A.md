@@ -16,7 +16,7 @@ find ```"filesharingDirectories"``` and replace it ```"filesharingDirectories": 
 
 # 2. About ApacheBenchmark Tool
 
-What is [ab](https://httpd.apache.org/docs/2.4/programs/ab.html) ? 
+What is [ab](https://httpd.apache.org/docs/2.4/programs/ab.html) ? It's be used for benchmarking server or something.
 
 ## (1) How to install ab
 
