@@ -24,7 +24,7 @@ You can configure shared paths from Docker -> Preferences... -> Resources -> Fil
 
 Problem : ```docker: Error response from daemon: Ports are not available: exposing port TCP 0.0.0.0:8000 -> 0.0.0.0:0: listen tcp 0.0.0.0:8000: bind: address already in use.```
 
-Firstly, you should check the port with ```lsof -i:port``` command, and use command ```kill -9``` kill this process.
+Firstly, you should check the port with ```lsof -i:port``` command, and use command ```kill -9(Note: must add -9 option)``` kill this process.
 
 ![image](https://user-images.githubusercontent.com/35942268/224697731-b1c29df8-cb35-49ed-a0fa-b45f874b1689.png)
 
