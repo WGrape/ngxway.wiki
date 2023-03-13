@@ -50,6 +50,10 @@ docker run --name testContainer -p insidePort:outsidePort-d testImage
 docker run --name nginxContainer -p 8010:80 -d nginx
 ```
 
+## (6) nanoCPUs can not be set
+Problem ：```docker: Error response from daemon: NanoCPUs can not be set, as your kernel does not support CPU CFS scheduler or the cgroup is not mounted```
+
+You can remove ```--cpus=$maxNCPU``` option in the ```ngxway``` file. More [detail](https://stackoverflow.com/questions/45335317/how-to-enable-cfs-cgroup-support-in-debian-ubuntu)
 
 # 2. About ApacheBenchmark Tool
 
