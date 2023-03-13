@@ -36,6 +36,21 @@ If no service using the target port on your machine, you can try to restart dock
 docker exec -it ngxwayContainer bsah
 ```
 
+## (5) failed to mapping port
+If you can't mapping port successfully, it may be caused by the incorrect order of the port mapping.
+
+```
+# correct
+docker run --name testContainer -p outsidePort:insidePort -d testImage
+
+# wrong
+docker run --name testContainer -p insidePort:outsidePort-d testImage
+
+# example
+docker run --name nginxContainer -p 8010:80 -d nginx
+```
+
+
 # 2. About ApacheBenchmark Tool
 
 What is [ab](https://httpd.apache.org/docs/2.4/programs/ab.html) ? It's be used for benchmarking server or something.
