@@ -22,7 +22,11 @@ You can configure shared paths from Docker -> Preferences... -> Resources -> Fil
 
 ## (3) ports are not available
 
-Firstly, you should check the port with ```lsof -i:port``` command, if no service using the target port on your machine, you can try to restart docker or system.
+Firstly, you should check the port with ```lsof -i:port``` command, and use command ```kill -9``` kill this process.
+
+![image](https://user-images.githubusercontent.com/35942268/224697731-b1c29df8-cb35-49ed-a0fa-b45f874b1689.png)
+
+If no service using the target port on your machine, you can try to restart docker or system.
 
 ```docker: Error response from daemon: Ports are not available: exposing port TCP 0.0.0.0:8000 -> 0.0.0.0:0: listen tcp 0.0.0.0:8000: bind: address already in use.```
 
