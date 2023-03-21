@@ -55,6 +55,9 @@ Problem ：```docker: Error response from daemon: NanoCPUs can not be set, as yo
 
 You can remove ```--cpus=$maxNCPU``` option in the ```ngxway``` file. More [detail](https://stackoverflow.com/questions/45335317/how-to-enable-cfs-cgroup-support-in-debian-ubuntu)
 
+## (7) docker couldn't stop
+If you couldn't stop the docker desktop by operating in UI, please try to use ```kill -9``` command or restart your mac.
+
 # 2. About ApacheBenchmark Tool
 
 What is [ab](https://httpd.apache.org/docs/2.4/programs/ab.html) ? It's be used for benchmarking server or something.
